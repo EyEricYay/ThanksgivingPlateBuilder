@@ -1,0 +1,14 @@
+.food-btn{
+    border-radius: 5px;
+    background-color: rgb(235, 141, 0);
+    border-color: rgb(199, 106, 0);
+}
+
+.food-btn:hover{
+    background-color: rgb(202, 98, 0)
+}
+
+body.food-coma{
+    backdrop-filter: blur(10px);
+    transform: rotate(10deg);
+}
